@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品 PRD 推演"
+  short_description: "按需推演产品需求与技术方案，可选交互推演、自主推演或直接交付"
+  default_prompt: "请用 $product-prd 复用已有资料，未指定模式时自行判断，先与我确认本次流程和交付物。"

@@ -1,0 +1,58 @@
+{
+  "destructive_ops": {
+    "value": "yes",
+    "evidence": "替换当前草稿会改写已有内容，须对具体版本确认"
+  },
+  "audit_needed": {
+    "value": "yes",
+    "evidence": "每次替换都要记录检查、授权和操作结果"
+  },
+  "multi_step": {
+    "value": "no",
+    "evidence": "单次请求内选择版式和重试，不需要维护或汇报任务计划"
+  },
+  "context_heavy": {
+    "value": "no",
+    "evidence": "只处理当前选择和精简的版式诊断，无独立探索任务"
+  },
+  "large_knowledge": {
+    "value": "no",
+    "evidence": "只使用少量内置版式和检查规则"
+  },
+  "long_sessions": {
+    "value": "no",
+    "evidence": "单次短交互只传递当前结果和简短错误"
+  },
+  "cross_session_memory": {
+    "value": "no",
+    "evidence": "不跨会话保留个人偏好"
+  },
+  "persistent_goals": {
+    "value": "no",
+    "evidence": "原稿有版本，但生成任务不要求断点续作"
+  },
+  "slow_operations": {
+    "value": "no",
+    "evidence": "首版要求即时预览，未规划长时后台作业"
+  },
+  "scheduled": {
+    "value": "no",
+    "evidence": "由用户手动触发"
+  },
+  "parallel_isolated": {
+    "value": "no",
+    "evidence": "同一轮只评估一种候选版式"
+  },
+  "external_ecosystem": {
+    "value": "no",
+    "evidence": "模型和渲染工具均在本机，不接插件"
+  },
+  "fixed_orchestration": {
+    "value": "no",
+    "evidence": "助手根据本轮诊断决定换版式还是停止"
+  },
+  "auto_completion": {
+    "value": "yes",
+    "evidence": "独立核验图片，失败时禁止交付该预览"
+  }
+}

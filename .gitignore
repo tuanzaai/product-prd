@@ -1,0 +1,13 @@
+# Generated results and local settings
+/.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/docs/
+/PRD.md
+/方案.md
+/prd/
+/features.json
+/delta.json
